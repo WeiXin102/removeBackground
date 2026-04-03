@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ===== Primary SEO ===== -->
+    <title>AI 背景去除工具 - 免费在线一键抠图 | BG Remover</title>
+    <meta name="description" content="免费在线 AI 背景去除工具，一键智能抠图，完全在浏览器本地运行，无需上传服务器，保护隐私。支持 JPG、PNG、WebP 格式，高质量透明背景输出。" />
+    <meta name="keywords" content="背景去除,抠图,AI抠图,去除背景,在线抠图,免费抠图,一键抠图,智能抠图,background removal,remove background,透明背景,PNG抠图" />
+    <meta name="author" content="BG Remover" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#6366f1" />
+    <link rel="canonical" href="https://your-domain.com/" />
+
+    <!-- ===== Open Graph / Facebook ===== -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BG Remover" />
+    <meta property="og:title" content="AI 背景去除工具 - 免费在线一键抠图" />
+    <meta property="og:description" content="免费在线 AI 背景去除工具，一键智能抠图，完全在浏览器本地运行，无需上传服务器，保护隐私。" />
+    <meta property="og:image" content="https://your-domain.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="BG Remover AI 背景去除工具截图" />
+    <meta property="og:url" content="https://your-domain.com/" />
+    <meta property="og:locale" content="zh_CN" />
+
+    <!-- ===== Twitter Card ===== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI 背景去除工具 - 免费在线一键抠图" />
+    <meta name="twitter:description" content="免费在线 AI 背景去除工具，一键智能抠图，完全在浏览器本地运行，无需上传服务器。" />
+    <meta name="twitter:image" content="https://your-domain.com/og-image.png" />
+
+    <!-- ===== Structured Data (JSON-LD) ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "BG Remover - AI 背景去除工具",
+      "url": "https://your-domain.com",
+      "description": "免费在线 AI 背景去除工具，一键智能抠图，完全在浏览器本地运行，无需上传服务器，保护用户隐私。",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "browserRequirements": "Requires a modern web browser with WebAssembly support",
+      "inLanguage": "zh-CN",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      },
+      "featureList": [
+        "AI 智能背景去除",
+        "浏览器本地处理，无需上传",
+        "支持 JPG、PNG、WebP 格式",
+        "高质量透明背景 PNG 输出",
+        "支持拖拽、粘贴上传",
+        "支持在线/本地模型切换"
+      ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-content">
+          <div class="logo">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            <span>BG Remover</span>
+          </div>
+          <p class="header-desc">基于 AI 的智能背景去除工具，完全在浏览器中运行，无需上传服务器</p>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="main" role="main">
+        <!-- Upload Section -->
+        <section class="upload-section" id="uploadSection" aria-label="图片上传区域">
+          <div class="upload-area" id="uploadArea" role="button" tabindex="0" aria-label="点击或拖拽上传图片">
+            <div class="upload-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M17 8L12 3L7 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 3V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h1 class="upload-title">上传图片，一键去除背景</h1>
+            <p>拖拽图片到此处，或点击选择图片</p>
+            <p class="upload-hint">支持 JPG、PNG、WebP 格式，最大 20MB</p>
+
+            <!-- Model Source Toggle -->
+            <div class="model-toggle-wrap" role="group" aria-label="模型来源选择">
+              <div class="model-toggle-group">
+                <button class="toggle-btn active" type="button" id="remoteModeBtn"
+                  title="从 HuggingFace 自动下载模型（briaai/RMBG-1.4）">
+                  🌐 在线模型
+                </button>
+                <button class="toggle-btn" type="button" id="localModeBtn"
+                  title="使用本地 /model/model_quantized.onnx">
+                  📁 本地模型
+                </button>
+              </div>
+              <p class="toggle-hint" id="toggleHint">自动从 HuggingFace 下载（首次约 170MB）</p>
+            </div>
+
+            <button class="btn btn-primary" type="button" id="selectBtn">选择图片</button>
+            <input type="file" id="fileInput" accept="image/*" style="display:none;" aria-label="选择图片文件" />
+          </div>
+        </section>
+
+        <!-- Processing Section -->
+        <section class="processing-section" id="processingSection" style="display:none;" aria-label="图片处理区域">
+          <div class="images-container">
+            <!-- Original Image -->
+            <div class="image-card">
+              <div class="image-card-header">
+                <span class="image-label">原始图片</span>
+              </div>
+              <div class="image-wrapper">
+                <img id="originalImage" alt="原始上传图片" />
+              </div>
+            </div>
+
+            <!-- Result Image -->
+            <div class="image-card result-card">
+              <div class="image-card-header">
+                <span class="image-label">去除背景后</span>
+                <button class="btn btn-sm btn-outline" id="downloadBtn" style="display:none;" type="button" aria-label="下载去背景后的图片">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  下载图片
+                </button>
+              </div>
+              <div class="image-wrapper checkerboard">
+                <img id="resultImage" alt="去除背景后的图片" style="display:none;" />
+                <!-- Loading State -->
+                <div class="loading-state" id="loadingState" role="status" aria-live="polite">
+                  <div class="spinner" aria-hidden="true"></div>
+                  <p id="statusText">正在初始化 AI 模型...</p>
+                  <div class="progress-bar-container" id="progressBarContainer" style="display:none;" role="progressbar" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" id="progressBar"></div>
+                  </div>
+                  <p class="progress-hint" id="progressHint"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="action-buttons">
+            <button class="btn btn-secondary" id="resetBtn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M3 12C3 7.02944 7.02944 3 12 3C14.8273 3 17.35 4.30093 19 6.34267" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M21 12C21 16.9706 16.9706 21 12 21C9.17273 21 6.65 19.6991 5 17.6573" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M19 2V7H14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5 22V17H10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              重新上传
+            </button>
+          </div>
+        </section>
+      </main>
+
+      <!-- Features Section -->
+      <section class="features" aria-label="产品特性">
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">🔒</div>
+          <h2>完全私密</h2>
+          <p>图片在浏览器本地处理，不会上传到任何服务器</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">⚡</div>
+          <h2>AI 驱动</h2>
+          <p>使用先进的深度学习模型，精准识别并去除背景</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">🎨</div>
+          <h2>高质量输出</h2>
+          <p>保留图片细节，输出高质量透明背景 PNG</p>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>Powered by <a href="https://github.com/xenova/transformers.js" target="_blank" rel="noopener noreferrer">@xenova/transformers.js</a> &amp; <a href="https://huggingface.co/briaai/RMBG-1.4" target="_blank" rel="noopener noreferrer">RMBG-1.4</a></p>
+      </footer>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
